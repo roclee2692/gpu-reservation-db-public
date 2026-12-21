@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1350" viewBox="0 0 2000 1350" font-family="PingFang SC, Heiti SC, STHeiti, Hiragino Sans GB, sans-serif">
+<rect x="0" y="0" width="2000" height="1350" fill="#ffffff"/>
+<line x1="350" y1="170" x2="350" y2="400" stroke="#333" stroke-width="2"/>
+<line x1="350" y1="650" x2="350" y2="400" stroke="#333" stroke-width="2"/>
+<line x1="350" y1="650" x2="650" y2="650" stroke="#333" stroke-width="2"/>
+<line x1="950" y1="650" x2="650" y2="650" stroke="#333" stroke-width="2"/>
+<line x1="950" y1="650" x2="1150" y2="330" stroke="#333" stroke-width="2"/>
+<line x1="1550" y1="200" x2="1150" y2="330" stroke="#333" stroke-width="2"/>
+<line x1="1550" y1="200" x2="1550" y2="500" stroke="#333" stroke-width="2"/>
+<line x1="1550" y1="800" x2="1550" y2="500" stroke="#333" stroke-width="2"/>
+<line x1="950" y1="650" x2="1250" y2="800" stroke="#333" stroke-width="2"/>
+<line x1="1550" y1="800" x2="1250" y2="800" stroke="#333" stroke-width="2"/>
+<line x1="950" y1="650" x2="950" y2="900" stroke="#333" stroke-width="2"/>
+<line x1="950" y1="1130" x2="950" y2="900" stroke="#333" stroke-width="2"/>
+<line x1="1550" y1="800" x2="1550" y2="980" stroke="#333" stroke-width="2"/>
+<line x1="1550" y1="1150" x2="1550" y2="980" stroke="#333" stroke-width="2"/>
+<line x1="350" y1="170" x2="150" y2="110" stroke="#666" stroke-width="1.5"/>
+<line x1="350" y1="170" x2="350" y2="55" stroke="#666" stroke-width="1.5"/>
+<line x1="350" y1="170" x2="580" y2="110" stroke="#666" stroke-width="1.5"/>
+<line x1="350" y1="650" x2="140" y2="590" stroke="#666" stroke-width="1.5"/>
+<line x1="350" y1="650" x2="140" y2="710" stroke="#666" stroke-width="1.5"/>
+<line x1="350" y1="650" x2="230" y2="790" stroke="#666" stroke-width="1.5"/>
+<line x1="350" y1="650" x2="470" y2="790" stroke="#666" stroke-width="1.5"/>
+<line x1="950" y1="650" x2="720" y2="530" stroke="#666" stroke-width="1.5"/>
+<line x1="950" y1="650" x2="830" y2="450" stroke="#666" stroke-width="1.5"/>
+<line x1="950" y1="650" x2="1000" y2="430" stroke="#666" stroke-width="1.5"/>
+<line x1="950" y1="650" x2="740" y2="760" stroke="#666" stroke-width="1.5"/>
+<line x1="950" y1="650" x2="810" y2="860" stroke="#666" stroke-width="1.5"/>
+<line x1="1550" y1="200" x2="1390" y2="80" stroke="#666" stroke-width="1.5"/>
+<line x1="1550" y1="200" x2="1620" y2="70" stroke="#666" stroke-width="1.5"/>
+<line x1="1550" y1="200" x2="1770" y2="200" stroke="#666" stroke-width="1.5"/>
+<line x1="1550" y1="800" x2="1770" y2="710" stroke="#666" stroke-width="1.5"/>
+<line x1="1550" y1="800" x2="1790" y2="800" stroke="#666" stroke-width="1.5"/>
+<line x1="1550" y1="800" x2="1770" y2="890" stroke="#666" stroke-width="1.5"/>
+<line x1="1550" y1="1150" x2="1750" y2="1090" stroke="#666" stroke-width="1.5"/>
+<line x1="1550" y1="1150" x2="1770" y2="1180" stroke="#666" stroke-width="1.5"/>
+<line x1="1550" y1="1150" x2="1550" y2="1275" stroke="#666" stroke-width="1.5"/>
+<line x1="950" y1="1130" x2="700" y2="1170" stroke="#666" stroke-width="1.5"/>
+<line x1="950" y1="1130" x2="1200" y2="1170" stroke="#666" stroke-width="1.5"/>
+<line x1="950" y1="1130" x2="950" y2="1285" stroke="#666" stroke-width="1.5"/>
+<rect x="275.0" y="142.0" width="150.0" height="56.0" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<text x="350" y="177.0" font-size="22.0" font-weight="bold" text-anchor="middle">课题组</text>
+<rect x="275.0" y="622.0" width="150.0" height="56.0" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<text x="350" y="657.0" font-size="22.0" font-weight="bold" text-anchor="middle">用户</text>
+<rect x="875.0" y="622.0" width="150.0" height="56.0" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<text x="950" y="657.0" font-size="22.0" font-weight="bold" text-anchor="middle">预约</text>
+<rect x="1475.0" y="172.0" width="150.0" height="56.0" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<text x="1550" y="207.0" font-size="22.0" font-weight="bold" text-anchor="middle">服务器</text>
+<rect x="1475.0" y="772.0" width="150.0" height="56.0" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<text x="1550" y="807.0" font-size="22.0" font-weight="bold" text-anchor="middle">GPU卡</text>
+<rect x="1475.0" y="1122.0" width="150.0" height="56.0" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<text x="1550" y="1157.0" font-size="22.0" font-weight="bold" text-anchor="middle">GPU型号</text>
+<rect x="875.0" y="1102.0" width="150.0" height="56.0" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<rect x="881.0" y="1108.0" width="138.0" height="44.0" fill="none" stroke="#111" stroke-width="2"/>
+<text x="950" y="1137.0" font-size="22.0" font-weight="bold" text-anchor="middle">使用记录</text>
+<polygon points="350,364.0 412.0,400 350,436.0 288.0,400" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<text x="350" y="406.0" font-size="17.0" text-anchor="middle">属于</text>
+<polygon points="650,614.0 712.0,650 650,686.0 588.0,650" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<text x="650" y="656.0" font-size="17.0" text-anchor="middle">发起</text>
+<polygon points="1150,294.0 1212.0,330 1150,366.0 1088.0,330" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<text x="1150" y="336.0" font-size="17.0" text-anchor="middle">预约于</text>
+<polygon points="1550,464.0 1612.0,500 1550,536.0 1488.0,500" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<text x="1550" y="506.0" font-size="17.0" text-anchor="middle">配有</text>
+<polygon points="1250,764.0 1312.0,800 1250,836.0 1188.0,800" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<text x="1250" y="806.0" font-size="17.0" text-anchor="middle">占用</text>
+<polygon points="950,864.0 1012.0,900 950,936.0 888.0,900" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<polygon points="950,870.0 1003.0,900 950,930.0 897.0,900" fill="#fff" stroke="#111" stroke-width="2"/>
+<text x="950" y="906.0" font-size="17.0" text-anchor="middle">产生</text>
+<polygon points="1550,944.0 1612.0,980 1550,1016.0 1488.0,980" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<text x="1550" y="986.0" font-size="17.0" text-anchor="middle">属于型号</text>
+<ellipse cx="150" cy="110" rx="40" ry="22.0" fill="#fff" stroke="#444" stroke-width="1.8"/>
+<text x="150" y="116.0" font-size="16.0" text-anchor="middle" text-decoration="underline">组编号</text>
+<ellipse cx="350" cy="55" rx="40" ry="22.0" fill="#fff" stroke="#444" stroke-width="1.8"/>
+<text x="350" y="61.0" font-size="16.0" text-anchor="middle">组名</text>
+<ellipse cx="580" cy="110" rx="65" ry="22.0" fill="#fff" stroke="#444" stroke-width="1.8"/>
+<text x="580" y="116.0" font-size="16.0" text-anchor="middle">周配额(卡时)</text>
+<ellipse cx="140" cy="590" rx="48" ry="22.0" fill="#fff" stroke="#444" stroke-width="1.8"/>
+<text x="140" y="596.0" font-size="16.0" text-anchor="middle" text-decoration="underline">用户编号</text>
+<ellipse cx="140" cy="710" rx="40" ry="22.0" fill="#fff" stroke="#444" stroke-width="1.8"/>
+<text x="140" y="716.0" font-size="16.0" text-anchor="middle">姓名</text>
+<ellipse cx="230" cy="790" rx="40" ry="22.0" fill="#fff" stroke="#444" stroke-width="1.8"/>
+<text x="230" y="796.0" font-size="16.0" text-anchor="middle">角色</text>
+<ellipse cx="470" cy="790" rx="48" ry="22.0" fill="#fff" stroke="#444" stroke-width="1.8"/>
+<text x="470" y="796.0" font-size="16.0" text-anchor="middle">联系方式</text>
+<ellipse cx="720" cy="530" rx="48" ry="22.0" fill="#fff" stroke="#444" stroke-width="1.8"/>
+<text x="720" y="536.0" font-size="16.0" text-anchor="middle" text-decoration="underline">预约编号</text>
+<ellipse cx="830" cy="450" rx="48" ry="22.0" fill="#fff" stroke="#444" stroke-width="1.8"/>
+<text x="830" y="456.0" font-size="16.0" text-anchor="middle">开始时间</text>
+<ellipse cx="1000" cy="430" rx="48" ry="22.0" fill="#fff" stroke="#444" stroke-width="1.8"/>
+<text x="1000" y="436.0" font-size="16.0" text-anchor="middle">结束时间</text>
+<ellipse cx="740" cy="760" rx="40" ry="22.0" fill="#fff" stroke="#444" stroke-width="1.8"/>
+<text x="740" y="766.0" font-size="16.0" text-anchor="middle">状态</text>
+<ellipse cx="810" cy="860" rx="48" ry="22.0" fill="#fff" stroke="#444" stroke-width="1.8"/>
+<text x="810" y="866.0" font-size="16.0" text-anchor="middle">创建时间</text>
+<ellipse cx="1390" cy="80" rx="56" ry="22.0" fill="#fff" stroke="#444" stroke-width="1.8"/>
+<text x="1390" y="86.0" font-size="16.0" text-anchor="middle" text-decoration="underline">服务器编号</text>
+<ellipse cx="1620" cy="70" rx="40" ry="22.0" fill="#fff" stroke="#444" stroke-width="1.8"/>
+<text x="1620" y="76.0" font-size="16.0" text-anchor="middle">主机名</text>
+<ellipse cx="1770" cy="200" rx="48" ry="22.0" fill="#fff" stroke="#444" stroke-width="1.8"/>
+<text x="1770" y="206.0" font-size="16.0" text-anchor="middle">机房位置</text>
+<ellipse cx="1770" cy="710" rx="46" ry="22.0" fill="#fff" stroke="#444" stroke-width="1.8"/>
+<text x="1770" y="716.0" font-size="16.0" text-anchor="middle" text-decoration="underline">GPU编号</text>
+<ellipse cx="1790" cy="800" rx="40" ry="22.0" fill="#fff" stroke="#444" stroke-width="1.8"/>
+<text x="1790" y="806.0" font-size="16.0" text-anchor="middle">卡序号</text>
+<ellipse cx="1770" cy="890" rx="40" ry="22.0" fill="#fff" stroke="#444" stroke-width="1.8"/>
+<text x="1770" y="896.0" font-size="16.0" text-anchor="middle">状态</text>
+<ellipse cx="1750" cy="1090" rx="48" ry="22.0" fill="#fff" stroke="#444" stroke-width="1.8"/>
+<text x="1750" y="1096.0" font-size="16.0" text-anchor="middle" text-decoration="underline">型号编号</text>
+<ellipse cx="1770" cy="1180" rx="48" ry="22.0" fill="#fff" stroke="#444" stroke-width="1.8"/>
+<text x="1770" y="1186.0" font-size="16.0" text-anchor="middle">型号名称</text>
+<ellipse cx="1550" cy="1275" rx="51" ry="22.0" fill="#fff" stroke="#444" stroke-width="1.8"/>
+<text x="1550" y="1281.0" font-size="16.0" text-anchor="middle">显存(GB)</text>
+<ellipse cx="700" cy="1170" rx="64" ry="22.0" fill="#fff" stroke="#444" stroke-width="1.8"/>
+<text x="700" y="1176.0" font-size="16.0" text-anchor="middle">实际开始时间</text>
+<ellipse cx="1200" cy="1170" rx="64" ry="22.0" fill="#fff" stroke="#444" stroke-width="1.8"/>
+<text x="1200" y="1176.0" font-size="16.0" text-anchor="middle">实际结束时间</text>
+<ellipse cx="950" cy="1285" rx="70" ry="22.0" fill="#fff" stroke="#444" stroke-width="1.8"/>
+<text x="950" y="1291.0" font-size="16.0" text-anchor="middle">平均利用率(%)</text>
+<text x="332" y="234" font-size="20.0" font-weight="bold" fill="#c0392b" text-anchor="middle">1</text>
+<text x="368" y="598" font-size="20.0" font-weight="bold" fill="#c0392b" text-anchor="middle">N</text>
+<text x="455" y="674" font-size="20.0" font-weight="bold" fill="#c0392b" text-anchor="middle">1</text>
+<text x="845" y="638" font-size="20.0" font-weight="bold" fill="#c0392b" text-anchor="middle">N</text>
+<text x="999" y="612" font-size="20.0" font-weight="bold" fill="#c0392b" text-anchor="middle">N</text>
+<text x="1441" y="223" font-size="20.0" font-weight="bold" fill="#c0392b" text-anchor="middle">1</text>
+<text x="1532" y="264" font-size="20.0" font-weight="bold" fill="#c0392b" text-anchor="middle">1</text>
+<text x="1568" y="748" font-size="20.0" font-weight="bold" fill="#c0392b" text-anchor="middle">N</text>
+<text x="1025" y="714" font-size="20.0" font-weight="bold" fill="#c0392b" text-anchor="middle">M</text>
+<text x="1445" y="788" font-size="20.0" font-weight="bold" fill="#c0392b" text-anchor="middle">N</text>
+<text x="932" y="714" font-size="20.0" font-weight="bold" fill="#c0392b" text-anchor="middle">1</text>
+<text x="968" y="1078" font-size="20.0" font-weight="bold" fill="#c0392b" text-anchor="middle">1</text>
+<text x="1532" y="864" font-size="20.0" font-weight="bold" fill="#c0392b" text-anchor="middle">N</text>
+<text x="1568" y="1098" font-size="20.0" font-weight="bold" fill="#c0392b" text-anchor="middle">1</text>
+<text x="1000.0" y="40" font-size="26" font-weight="bold" text-anchor="middle">实验室 GPU 算力预约与使用管理 E-R 图</text>
+</svg>
